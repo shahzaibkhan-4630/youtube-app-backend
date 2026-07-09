@@ -1,0 +1,18 @@
+{
+  "name": "chai-backend-series",
+  "version": "1.0.0",
+  "description": "A youtube app backend",
+  "keywords": [
+    "javascript",
+    "nodejs",
+    "expressjs",
+    "mongodb"
+  ],
+  "license": "ISC",
+  "author": "Shahzaib Khan",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
