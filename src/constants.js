@@ -1,1 +1,1 @@
-export const DB_NAME = "youtube app backend";
+export const DB_NAME = "youtube_app_backend";
