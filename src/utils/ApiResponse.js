@@ -7,6 +7,8 @@ class ApiResponse {
   }
 }
 
+export default ApiResponse;
+
 // Server Status Codes
 // Informational Response Range (100 - 199)
 // Succesfull Response Range (200 - 299)
